@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2044 985" width="2044" height="985" role="img" aria-label="MAS.S63 2026 Cover Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1024"/>
+      <stop offset="50%" stop-color="#121a36"/>
+      <stop offset="100%" stop-color="#0a0d18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="52%" r="38%">
+      <stop offset="0%" stop-color="#5d78ff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#2c3d82" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090c1d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="2044" height="985" fill="url(#bg)"/>
+  <rect width="2044" height="985" fill="url(#glow)"/>
+  <line x1="1022" y1="0" x2="1022" y2="985" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+  <rect x="36" y="36" width="1972" height="913" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Top-left institutional mark placeholder -->
+  <text x="96" y="108" fill="#ffffff" fill-opacity="0.82" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" letter-spacing="4">MIT MEDIA LAB   /   CRITICAL MATTER</text>
+
+  <!-- Top-right QR placeholder -->
+  <rect x="1816" y="72" width="132" height="132" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="1882" y="144" text-anchor="middle" fill="#ffffff" fill-opacity="0.45" font-family="Inter, sans-serif" font-size="18" font-weight="600" letter-spacing="2">QR</text>
+
+  <!-- Main course title -->
+  <text x="430" y="395" fill="#ffffff" fill-opacity="0.72" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="500">Course</text>
+  <text x="430" y="485" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="82" font-weight="700">Critical Matter: Body,</text>
+  <text x="430" y="582" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="82" font-weight="700">Emotion and Material</text>
+  <text x="430" y="679" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="82" font-weight="700">Intelligence</text>
+
+  <!-- Course code & schedule -->
+  <text x="430" y="775" fill="#ffffff" fill-opacity="0.88" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700">MAS.S63 · Fall 2026</text>
+  <text x="430" y="824" fill="#ffffff" fill-opacity="0.75" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="500">Friday, 2–5 pm in E15-341</text>
+
+  <!-- Placeholder notice -->
+  <text x="1948" y="914" text-anchor="end" fill="#ffffff" fill-opacity="0.42" font-family="Inter, monospace, sans-serif" font-size="20" letter-spacing="2">COVER PLACEHOLDER · REPLACE WITH images/cover.webp + cover.jpg (2044×985)</text>
+</svg>

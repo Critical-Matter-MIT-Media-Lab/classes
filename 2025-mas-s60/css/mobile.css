@@ -1,0 +1,224 @@
+/* Mobile-specific styles for MAS.S60 2025 (<= 960px) */
+
+@media (max-width: 960px) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  section {
+    scroll-snap-align: none;
+  }
+
+  /* Hide wide desktop poster section; mobile-header provides identity + navigation */
+  #hero {
+    display: none;
+  }
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 3;
+    padding: 14px 20px;
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .mobile-brand {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .mobile-nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  .mobile-nav a {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+    padding: 4px 2px;
+  }
+
+  /* Group Projects Section */
+  #selected_work {
+    height: 100svh;
+    min-height: 100vh;
+    padding: 0;
+  }
+
+  #selected_work .section-heading {
+    display: none;
+  }
+
+  #selected_work nav {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    transform: none;
+    padding: 48px 20px 40px;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.35) 70%, transparent 100%);
+  }
+
+  #selected_work ol {
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  #selected_work ol li {
+    padding: 0;
+    text-align: left;
+  }
+
+  #selected_work ol li a {
+    font-size: 1rem;
+    display: block;
+    padding: 8px 0;
+    line-height: 1.25;
+    opacity: 0.3;
+    filter: blur(1.5px);
+    transform-origin: left center;
+  }
+
+  #selected_work ol:hover li a,
+  #selected_work ol:focus-within li a {
+    opacity: 0.3;
+    filter: blur(1.5px);
+  }
+
+  #selected_work ol li a.mobile-active {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1.05);
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+  }
+
+  .project-authors {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    opacity: 0.75;
+    white-space: normal;
+    line-height: 1.5;
+    max-width: 82%;
+  }
+
+  .project-authors::before {
+    display: none;
+  }
+
+  #selected_work ol li a.mobile-active .project-authors {
+    opacity: 1;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+  }
+
+  .bg-media.is-active {
+    opacity: 0.65;
+  }
+
+  /* Team Section */
+  #team {
+    padding: 60px 0;
+    min-height: auto;
+  }
+
+  #team .section-heading {
+    margin-bottom: 40px;
+  }
+
+  .members-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 0 24px;
+  }
+
+  .member-main {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .members-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .member-card img {
+    max-width: 160px;
+  }
+
+  .member-card h3 {
+    font-size: 14px;
+  }
+
+  .member-card .subtitle {
+    font-size: 11px;
+  }
+
+  /* Students Section */
+  #students {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  #students .section-heading {
+    margin-bottom: 32px;
+  }
+
+  .students-container {
+    padding: 0 20px;
+    max-width: 100%;
+    gap: 28px;
+  }
+
+  .student-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .row-label {
+    min-width: auto;
+    font-size: 14px;
+  }
+
+  .row-members {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .students-container .member-card {
+    width: 80px;
+    flex: 0 0 80px;
+  }
+
+  .students-container .member-card img {
+    width: 80px;
+    height: 80px;
+    max-width: 80px;
+  }
+
+  .students-container .member-card h4 {
+    font-size: 9px;
+    margin-top: 5px;
+  }
+}
