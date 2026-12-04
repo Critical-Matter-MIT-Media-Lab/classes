@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2044 985" width="2044" height="985" role="img" aria-label="MAS.S63 2026 Cover Placeholder">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1024"/>
-      <stop offset="50%" stop-color="#121a36"/>
-      <stop offset="100%" stop-color="#0a0d18"/>
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="50%" stop-color="#181818"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
     <radialGradient id="glow" cx="76%" cy="52%" r="38%">
-      <stop offset="0%" stop-color="#5d78ff" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#2c3d82" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#090c1d" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="2044" height="985" fill="url(#bg)"/>

@@ -1,6 +1,6 @@
 /* Hero cover section */
 #hero {
-  background: #090c1d;
+  background: #000;
   height: 100vh;
   overflow: hidden;
   display: flex;
@@ -26,7 +26,9 @@
   max-height: calc(100vh - 150px);
   object-fit: contain;
   object-position: center top;
-  opacity: 0.9;
+  opacity: 0.92;
+  -webkit-mask-image: linear-gradient(to bottom, #000 93%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 93%, transparent 100%);
 }
 
 #links {
