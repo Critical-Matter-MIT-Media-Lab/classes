@@ -12,20 +12,15 @@ html {
   touch-action: manipulation;
   background: #000;
   color: #fff;
-  scroll-snap-type: y proximity;
+  scroll-snap-type: y mandatory;
   scroll-behavior: smooth;
-}
-
-html,
-body {
-  height: 100%;
 }
 
 body {
   background: #000;
   width: 100%;
-  overflow-x: hidden;
-  overflow-y: auto;
+  min-height: 100%;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -92,6 +87,7 @@ section {
   z-index: 1;
   min-height: 100vh;
   scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
 section li,
