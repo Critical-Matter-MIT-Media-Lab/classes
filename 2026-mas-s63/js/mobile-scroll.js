@@ -115,7 +115,7 @@
   document.addEventListener(
     'touchstart',
     (e) => {
-      if (!mql.matches) return;
+      if (!mql.matches || (window.MASS63Media && window.MASS63Media.isModalOpen())) return;
       touchStartY = e.touches[0].clientY;
       if (isProjectSectionInView() && !isLocked) {
         lockScroll();
@@ -127,7 +127,7 @@
   document.addEventListener(
     'touchmove',
     (e) => {
-      if (!mql.matches || !isLocked) return;
+      if (!mql.matches || !isLocked || (window.MASS63Media && window.MASS63Media.isModalOpen())) return;
       e.preventDefault();
     },
     { passive: false }
@@ -136,7 +136,7 @@
   document.addEventListener(
     'touchend',
     (e) => {
-      if (!mql.matches || !isLocked) return;
+      if (!mql.matches || !isLocked || (window.MASS63Media && window.MASS63Media.isModalOpen())) return;
       const touchEndY = e.changedTouches[0].clientY;
       const deltaY = touchStartY - touchEndY;
       if (Math.abs(deltaY) > swipeThreshold) {
