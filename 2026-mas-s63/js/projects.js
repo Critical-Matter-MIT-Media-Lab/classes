@@ -88,7 +88,9 @@
       thumb.className = 'bg-thumb';
       thumb.alt = '';
       thumb.decoding = 'async';
-      thumb.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+      thumb.src = slug
+        ? 'media/' + slug + '-poster.webp'
+        : 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
       wrapper.appendChild(thumb);
 
       const start = link.getAttribute('data-video-start') || '0';
